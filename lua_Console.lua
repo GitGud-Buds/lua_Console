@@ -1,5 +1,58 @@
 --range[15][18]
 local database_snapshots={"local c=require(module_name).c_UpBinds.dual_Capable_Map{\
+\9[\"local meta_Script=[===[\\\
+require(module_name).arithmetiCalc.initcalc=_\\\
+require(module_name).arithmetiCalc.imptalgo=require(module_name).algorithms\\\
+local x,y,z,a,b,c=require(module_name).arithmetiCalc(0,0,0,0,0,0)\\\
+local initial_states={\\\
+sizes={0.3,0.3},\\\
+axes={\\\
+{1,-math.sqrt(3)},\\\
+{math.sqrt(3),-1},\\\
+{2,0},\\\
+{math.sqrt(3),1},\\\
+{1,math.sqrt(3)},\\\
+{0,2}\\\
+},\\\
+dimenses={\\\
+{%d,%d,var=x},\\\
+{%d,%d,var=y},\\\
+{%d,%d,var=z},\\\
+{%d,%d,var=a},\\\
+{%d,%d,var=b},\\\
+{%d,%d,var=c}\\\
+}\\\
+}\\\
+for _,perm in require(module_name).permutation_Generator({x,y,z,a,b,c},{1,stateless=true})do\\\
+initial_states.relations=require(module_name).true_Iterator({-2,2,-2,2,-2,2,-2,2,-2,2,step1=4,step2=4,step3=4,step4=4,step5=4,function(states)\\\
+local comprehended={}\\\
+for idx=1,#perm-1 do\\\
+comprehended[idx]={perm[idx],\\\"==\\\",states.ctrls[idx],dof=0.1}\\\
+end\\\
+comprehended[1+#comprehended]={perm[#perm],\\\">=\\\",-2}\\\
+comprehended[1+#comprehended]={perm[#perm],\\\"<=\\\",2}\\\
+return comprehended\\\
+end},_,initial_states.relations)\\\
+end\\\
+print(require(module_name).serialise(initial_states.relations,\\\"\\\\t\\\"))\\\
+return require(module_name).dimensional_Animator(initial_states)\\\
+]===]\\\
+local scripts={}\\\
+for idx1=-3,0,3 do\\\
+for idx2=-3,0,3 do\\\
+for idx3=-3,0,3 do\\\
+for idx4=-3,0,3 do\\\
+for idx5=-3,0,3 do\\\
+for idx6=-3,0,3 do\\\
+scripts[1+#scripts]=string.format(meta_Script,idx1,3+idx1,idx2,3+idx2,idx3,3+idx3,idx4,3+idx4,idx5,3+idx5,idx6,3+idx6)\\\
+end\\\
+end\\\
+end\\\
+end\\\
+end\\\
+end\\\
+local collect=require(module_name).c_UpBinds.thread_Consolidator(scripts)\\\
+require(module_name).plot_Pixels(collect)\"]=\"hexeract\",\
 \9[\"local loaded_module=require(module_name)\\\
 loaded_module.arithmetiCalc.initcalc=nil\\\
 loaded_module.arithmetiCalc.imptalgo=loaded_module.algorithms\\\
@@ -189,64 +242,33 @@ n=1+n\\\
 until not status\\\
 coroutine.close(threads[1])\\\
 coroutine.close(threads[2])\\\
-os.execute('magick -loop 0 -dispose previous -delay 10 /sdcard/Fonts/*.bmp \\\"/sdcard/Download/rotated Animation.gif\\\"')\"]=\"rotated Parabolae\",\
-\9[\"local meta_Script=[===[\\\
-require(module_name).arithmetiCalc.initcalc=_\\\
-require(module_name).arithmetiCalc.imptalgo=require(module_name).algorithms\\\
-local x,y,z,a,b,c=require(module_name).arithmetiCalc(0,0,0,0,0,0)\\\
-local initial_states={\\\
-sizes={0.3,0.3},\\\
-axes={\\\
-{1,-math.sqrt(3)},\\\
-{math.sqrt(3),-1},\\\
-{2,0},\\\
-{math.sqrt(3),1},\\\
-{1,math.sqrt(3)},\\\
-{0,2}\\\
-},\\\
-dimenses={\\\
-{%d,%d,var=x},\\\
-{%d,%d,var=y},\\\
-{%d,%d,var=z},\\\
-{%d,%d,var=a},\\\
-{%d,%d,var=b},\\\
-{%d,%d,var=c}\\\
-}\\\
-}\\\
-for _,perm in require(module_name).permutation_Generator({x,y,z,a,b,c},{1,stateless=true})do\\\
-initial_states.relations=require(module_name).true_Iterator({-2,2,-2,2,-2,2,-2,2,-2,2,step1=4,step2=4,step3=4,step4=4,step5=4,function(states)\\\
-local comprehended={}\\\
-for idx=1,#perm-1 do\\\
-comprehended[idx]={perm[idx],\\\"==\\\",states.ctrls[idx],dof=0.1}\\\
-end\\\
-comprehended[1+#comprehended]={perm[#perm],\\\">=\\\",-2}\\\
-comprehended[1+#comprehended]={perm[#perm],\\\"<=\\\",2}\\\
-return comprehended\\\
-end},_,initial_states.relations)\\\
-end\\\
-print(require(module_name).serialise(initial_states.relations,\\\"\\\\t\\\"))\\\
-return require(module_name).dimensional_Animator(initial_states)\\\
-]===]\\\
-local scripts={}\\\
-for idx1=-3,0,3 do\\\
-for idx2=-3,0,3 do\\\
-for idx3=-3,0,3 do\\\
-for idx4=-3,0,3 do\\\
-for idx5=-3,0,3 do\\\
-for idx6=-3,0,3 do\\\
-scripts[1+#scripts]=string.format(meta_Script,idx1,3+idx1,idx2,3+idx2,idx3,3+idx3,idx4,3+idx4,idx5,3+idx5,idx6,3+idx6)\\\
-end\\\
-end\\\
-end\\\
-end\\\
-end\\\
-end\\\
-local collect=require(module_name).c_UpBinds.thread_Consolidator(scripts)\\\
-require(module_name).plot_Pixels(collect)\"]=\"hexeract\"\
+os.execute('magick -loop 0 -dispose previous -delay 10 /sdcard/Fonts/*.bmp \\\"/sdcard/Download/rotated Animation.gif\\\"')\"]=\"rotated Parabolae\"\
 }\
 local b=require(module_name).c_UpBinds.dual_Capable_Map{\
 }\
 local a=require(module_name).c_UpBinds.dual_Capable_Map{\
+\9[\"io.input(io.stdin):read()\\\
+local line_number,bool,directory=0,require(module_name).directory_Match()\\\
+for file_line in io.input(directory):lines(\\\"L\\\")do\\\
+line_number=1+line_number\\\
+if string.match(file_line,\\\"%s+\\\\n$\\\")then\\\
+if bool then\\\
+bool=false\\\
+end\\\
+local presentation\\\
+if utf8.len(file_line)>127 then\\\
+presentation=file_line(\\\":127\\\")\\\
+else\\\
+presentation=file_line:sub(1,-2)\\\
+end\\\
+print(line_number,presentation)\\\
+end\\\
+end\\\
+io.input(directory):close()\\\
+if bool then\\\
+print(\\\"No Problematic Line Exists!\\\")\\\
+end\"]=\"space before EOL\",\
+\9[\"Theoretical\"]=c,\
 \9[\"os.execute(\\\"rm -rvf $PREFIX/local/cTinkering\\\")\\\
 os.execute(\\\"mkdir -v -m +rwx $PREFIX/local/cTinkering\\\")\\\
 io.output(os.getenv(\\\"PREFIX\\\")..\\\"/local/cTinkering/cSrc\\\"):write([===[\\\
@@ -268,35 +290,23 @@ os.execute(\\\"$PREFIX/local/cTinkering/cProgram\\\")\\\
 print(\\\"------\\\\n\\\")\\\
 end\\\
 os.execute(\\\"rm -rvf $PREFIX/local/cTinkering\\\")\"]=\"c WhiteBoard\",\
-\9[\"Theoretical\"]=c,\
 \9[\"local dictation,arg1,arg2,arg3=...\\\
 local loaded_module=require(module_name)\\\
 if dictation==\\\"d\\\"then\\\
+print(\\\"Please Share Files to Be Used as BootStraps then Return with a Notice ...\\\")\\\
 io.input(io.stdin):read()\\\
-loaded_module.directory_Contrast(_,_,arg1 or 27,arg2 or 27,arg3)\\\
+loaded_module.directory_Contrast(nil,nil,arg1 or 27,arg2 or 27,arg3)\\\
 elseif dictation==\\\"f\\\"then\\\
+print(\\\"Please Share Files to Be Used as BootStraps then Return with a Notice ...\\\")\\\
 io.input(io.stdin):read()\\\
-local results=loaded_module.directory_Match()\\\
-loaded_module.directory_Contrast('\\\"'..results[2]..'\\\"','\\\"'..results[5]..'\\\"',arg1 or 27,arg2 or 27,arg3)\\\
+local matched=loaded_module.directory_Match()\\\
+loaded_module.directory_Contrast('\\\"'..matched[2]..'\\\"','\\\"'..matched[5]..'\\\"',arg1 or 27,arg2 or 27,arg3)\\\
 elseif dictation==\\\"s\\\"then\\\
 loaded_module.directory_Contrast(\\\"/sdcard/Download/Codes/\\\",\\\"/sdcard/Download/Codes/\\\",arg1 or 27,arg2 or 27,arg3)\\\
-end\"]=\"directory Contrast\",\
-\9[\"io.input(io.stdin):read()\\\
-local line_number,bool,problematic,directory=0,true,{},select(2,require(module_name).directory_Match())\\\
-for file_line in io.input(directory):lines(\\\"L\\\")do\\\
-line_number=1+line_number\\\
-if string.match(file_line,\\\"%s+\\\\n$\\\")then\\\
-bool=false\\\
-problematic[1+#problematic]=line_number\\\
-end\\\
-end\\\
-io.input(directory):close()\\\
-print(bool)\\\
-print(require(module_name).serialise(problematic,true))\"]=\"space before EOL\"\
+end\"]=\"directory Contrast\"\
 }\
 local _=require(module_name).c_UpBinds.dual_Capable_Map{\
 \9[\"Applets\"]=a,\
-\9[\"disambiguity\"]=b,\
 \9[\"chcp 65001\\13\\\
 @echo off\\13\\\
 setlocal enabledelayedexpansion\\13\\\
@@ -318,70 +328,348 @@ set \\\"directory!index!=\\\"\\13\\\
 set \\\"temp=\\\"\\13\\\
 )\\13\\\
 cmd\\13\\\
-pause\"]=\"lua_Console.bat\"\
+pause\"]=\"lua_Console.bat\",\
+\9[\"disambiguity\"]=b\
 }\
 return _",
 "local m=require(module_name).c_UpBinds.dual_Capable_Map{\
-\9[\"正弦定理\"]=\"解斜三角形\",\
-\9[\"已知f₂(x)=ax+b，若f₁(m)=f₁(n+m)，求函数f₁(f₂(x))一对可能的等值对应x值所需满足的规律\"]=\"抽象函数变换\",\
-\9[\"approach to factorisation of abcx³+(bcd+ace+abf)x²y+(cde+aef+bdf)xy²+defy³ alike integral expressions\"]=\"factorisation\",\
-\9[\"平面几何证明、解题重要手段\"]=\"methodological thread\",\
-\9[\"代数证明、解题意识\"]=\"methodological thread\",\
-\9[\"有序分组组合的分布与总数\"]=\"有序分组组合\",\
-\9[\"approach to factorisation of abx²+(ad+bc)xy+cdy² alike integral expressions\"]=\"factorisation\",\
-\9[\"勾股数的求法\"]=\"解直角三角形\",\
-\9[\"余弦定理\"]=\"解斜三角形\",\
-\9[\"已知条件不全——除了点在函数对应图像上——的解题方法\"]=\"methodological thread\",\
-\9[\"一个n边形共有多少条对角线？\"]=\"有序分组组合\",\
-\9[\"命题的构成与判断\"]=\"逻辑\"\
+\9[\"memorisation applies better to mass-repeated equivalent requests on a few distinct answers while dual-representation works by mapping objects to attributes and applies better when few requests share a common answer\"]=\"metatable&usage\",\
+\9[\"techniques to pass non-global values across function boundaries in C:\\\
+to pass Lua values to non-Capi-bound functions - pass lua_State\\\
+to pass Lua values to Capi-bound functions - perform lua_pcall(k) and catch any Lua errors by the way\\\
+to pass C values to continuation functions - make use of the context parameter when lua_pcallk\"]=\"capi\",\
+\9[\"\\\"a()b\\\" captures the position between characters - actually position of b\"]=\"unique feature\",\
+\9[\"table.unpack(table,i,j)\"]=\"unique feature\",\
+\9[\"\\\"%bxy\\\" - balanced string pattern\"]=\"clarification\",\
+\9[\"Values of each Lua type share a universal metatable, except for tables and full userdata.\"]=\"metatable&usage\",\
+\9[\"error(errobj) where errobj can be any value\"]=\"unique feature\",\
+\9[\"the .name field only works when debug.getinfo is invoked with a number\"]=\"solitary\",\
+\9[\"\\\"\\\\z\\\" skips all subsequent space chars until non-space\"]=\"unique feature\",\
+\9[\"_ENV refers to current environment and free names are implicitly prepended by _ENV. anywhere in Lua source code - any chunk is compiled equivalently to local _ENV=env or global_environment return function(...)end - this allows manipulations of current environment or global environment such as:\\\
+let _ENV inherit from _G to bar assignments to global environment - new assignments go to the new _ENV unless made explicit when prefixed with _G (through field _G of global environment)\\\
+local _G=_G _ENV=nil\\\
+local function factory(_ENV)return function()return a end end local closure=factory{a=6}\"]=\"environment\",\
+\9[\"Objects carrying their own attributes indexed with a unique key can share a single metatable.\"]=\"metatable&usage\",\
+\9[\"A queue rather than recursion is requisite to implement breadth-first instead of depth-first search behaviour.\"]=\"algorithm\",\
+\9[\"use load (or loadfile) to load a chunk with a different environment while in capi - load the chunk then alter its first upvalue with lua_setupvalue()\"]=\"environment\",\
+\9[\"upon collision replace the same position in hashmap with another data structure say, linked list\"]=\"algorithm\",\
+\9[\"let each finalisation create a new (temporary) object that will run the next finaliser to perform an action on each collection cycle\"]=\"finaliser\",\
+\9[\"list of expressions appears in 4 constructs: multiple assignments, arguments to function call, return statement and table constructor\"]=\"solitary\",\
+\9[\"a>>-1 negative displacement shifts in the opposite direction\"]=\"unique feature\",\
+\9[\"function class:method()end adds self as 1st hidden parameter to method definition while instance:method() adds instance as 1st hidden argument to method invocation\"]=\"object-oriented\",\
+\9[\"math.ult() - unsigned less than\"]=\"clarification\",\
+\9[\"table.pack(...) can handle valid nils, unlike{...}\"]=\"unique feature\",\
+\9[\"To implement symmetric coroutine, define a transfer function that coroutine.yield(signal), with signal as directive to a dispatcher which coroutine to run next.\"]=\"coroutine\",\
+\9[\"_ is just an ordinary identifier initialised with literal nil and can be redefined - _=nil to restore its original value, also it's good practice to restrict its assignment to local _\"]=\"solitary\",\
+\9[\"Stateless iterators are light functions (instead of closures) that reference no upvalue, nonetheless the involvement of any table in say the invariant state obviates this feature.\"]=\"closure\",\
+\9[\"status of coroutine that is resuming another coroutine is \\\"normal\\\" since itself is not running\"]=\"coroutine\",\
+\9[\"\\\"%f[%w]\\\" - frontier string pattern\"]=\"clarification\",\
+\9[\"to force a number to be an integer bitwise or it with 0 - an error is raised if the number is not, as desired in some cases, otherwise use math.tointeger\"]=\"solitary\",\
+\9[\"A properly defined function class:new()end method allows creation of subclasses through sequential invocations like first subclass=class:new() then instance=subclass:new() - uninstantiated subclass is no different from another instance of class until instantiation.\"]=\"object-oriented\",\
+\9[\"A full userdatum is only equal to itself while a light userdatum is equal to any other light userdatum representing the same pointer, hence the true usage of light userdata for comparing, mapping or finding C objects in Lua.\"]=\"solitary\",\
+\9[\"Each encapsulating pcallk's continuation function will be called following innermost return of the coroutine - none of them will be missed!\"]=\"capi continuation\",\
+\9[\"create a metatable with a finaliser (as __gc) and anchor it somewhere before the program terminates to emulate on-exit action in c\"]=\"finaliser\",\
+\9[\"Erroneous coroutine does not unwind its call stack (nor its lua_State stack if capi involved) - they can always be inspected afterward (in capi's case error object would be left on top).\"]=\"coroutine\",\
+\9[\"Closures, when output via assignments to global variables, could be created by do block end (in addition to function factories) - they serve as good technique for sandboxing.\"]=\"closure\",\
+\9[\"Error object catched by lua_pcallk will be pushed onto stack of its continuation function alongside assignment to its status parameter, which will be set as corresponding error code.\"]=\"capi continuation\",\
+\9[\"use _ENV or _G to bypass name shadowing of local scope\"]=\"environment\",\
+\9[\"memorise table should be share-able - dedicate a function parameter to this cause\"]=\"metatable&usage\"\
 }\
 local l=require(module_name).c_UpBinds.dual_Capable_Map{\
-\9[\"对数运算性质\"]=\"illustrated\",\
-\9[\"如何找到一个角度，使得更高维度能以夹角两两相同的方式均匀分布在当前维度？\"]=\"speculation\",\
-\9[\"如何区别、理解单位转换与进制转换？\"]=\"speculation\",\
-\9[\"一元二次方程配方法推导求根公式\"]=\"illustrated\"\
+\9[\"techniques to return array from function - if array is declared outside function scope, let the caller provide length of array or declare array parameter as pointer-to-array types (in which case array size\\\\step will be preserved and obtainable inside the function body), otherwise (when array originates from inside function) either dynamically allocate memory on the heap or wrap array in structure - in former case length of array must be output with aid of a pointer as parameter - this is called an output parameter, a technique often seen in libraries written in c - in latter case if array is not fixed in length, either member of structure (pointer to element 0 of array as member) or structure itself (flexible array as member) requires dynamic memory allocation, too\"]=\"function i\\\\o and assignments\",\
+\9[\"_Alignof and sizeof requires parentheses if data type rather than variable as operand\"]=\"function i\\\\o and assignments\",\
+\9[\"structure fields, union alternatives and array elements can be function pointers, so can parameter variables and return values\"]=\"function pointer\",\
+\9[\"to(initialise a pointer - either take address of an existent lvalue or assign with NULL or reference existent pointer){\\\
+char *string=\\\"hello\\\";\\\
+int *pointer_to_zeroth_element_of_array=name_of_array;\\\
+void (*function_pointer)()=&name_of_function;\\\
+void (*function_pointer)()=another_function_pointer;\\\
+}or(assign with an array constructor)\\\
+int *array_pointer=(int[]){1,2,3};\\\
+why(such assignment is possible as opposed to common expectation lies in the fact that constructors are lvalues - or dynamically allocate memory (on the heap)){\\\
+struct numbers{\\\
+int integer;\\\
+float float_point;\\\
+};\\\
+struct numbers *instance=malloc(sizeof(struct numbers));\\\
+instance->float_point=2.7f;\\\
+}such a pointer, dynamically allocated, could escape scope of its origin - a mechanism handing permission of manipulation of its lifecycle over completely to the programmer\"]=\"pointer initialisation\",\
+\9[\"within header of a for statement declaration is limited to a single use - yet with potentially more than 1 variables (of the same type) combined - variables thus declared is visible to the for statement as a whole\"]=\"comma\",\
+\9[\"pointer-to-array(types are only meaningful as such){\\\
+struct chesspiece *board[8][8];\\\
+struct chesspiece *(*row_pointer)[8];\\\
+row_pointer=&board[5];\\\
+}where(omission of only length of the 1st dimension is allowed in declaration of a multi-dimensional array)\\\
+struct chesspiece *board[][8];\\\
+and(degradation to pointer due to type conversion happens solely to the outermost dimension, because pointer arithmetics needs to know the pace when caculating step size - although pointer-to-array-element types would normally suffice){\\\
+struct chesspiece **row_pointer;\\\
+row_pointer=board[5];\\\
+}step size information would become lost rendering it impossible to traverse rows solely by pointer arithmetics\"]=\"pointer\",\
+\9[\"file-scope global+static variables and static local variables share the same trait in that they can only be initialised with static values or addresses of other file-scope global+static or static local variables - only these values can be determined before runtime\"]=\"variable\",\
+\9[\"An artificial block can nest directly inside another block.\"]=\"statement in general\",\
+\9[\"A conditional expression with iftrue omitted like x?:y is compare-able to x or y in Lua.\"]=\"means to avoid multiple evaluations\\\\repetitive side effects\",\
+\9[\"use of extern declarations doesn't allocate memory space - it only makes variables defined elsewhere usable in current scope\"]=\"variable\",\
+\9[\"x[y] is equivalent to *(x+y), and when x is an identifier representing an array it is converted automatically to &x[0] - so these two expressions (&x[0])[y]and *(&x[0]+y)are both equivalent to x[y].\"]=\"pointer\",\
+\9[\"here’s(a simple tree structure where each tree node holds data of type PAYLOAD plus two subtrees){\\\
+struct foo{\\\
+PAYLOAD payload;\\\
+struct foo *left;\\\
+struct foo *right;\\\
+};\\\
+}now(here’s a function to null out both pointers in left subtree){\\\
+void null_left(struct foo *a){\\\
+a->left->left=NULL;\\\
+a->left->right=NULL;\\\
+}\\\
+}since(*a and *a->left have the same data type, they could legitimately alias - therefore compiled code for null_left must read a->left again from memory when executing the second assignment statement - to explicitly enable optimisation by re-writing null_left so that it won't read a->left again){\\\
+void null_left(struct foo *a){\\\
+struct foo *b=a->left;\\\
+b->left=NULL;\\\
+b->right=NULL;\\\
+}\\\
+}(a more elegant approach to the same effect is with restrict){\\\
+void null_left(struct foo *restrict a){\\\
+a->left->left=NULL;\\\
+a->left->right=NULL;\\\
+}\\\
+}declaring(a as restrict asserts no other pointer such as a->left will point to the same memory space as a, therefore, a->left->left cannot be the same memory location as a->left - the meaning of a->left stays unchanged and accountable\\\\credible throughout the function - knowing this the compiler may decide not to reload a->left for the second assignment statement - of course it would be looking for trouble if you made such assignment before calling null_left)\\\
+a->left=a;\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"type qualifiers( - each pertaining to a different issue - are advices to the compiler concerning how variable declared will be used, so more than one can be used together, for example)\\\
+const volatile mapped;\\\
+declares(a variable that the program is not allowed to alter but might see a different value upon each examination - perhaps a special case such as a certain hardware register or part of shared memory?){\\\
+type qualifiers - const mutable restrict volatile\\\
+storage class specifiers - auto register static\\\
+thread_local extern\\\
+function specifiers - inline\\\
+}some of these keywords are merely hints to the compiler for optimisation, on premise that certain promises are met - pretty opposite of the misconception that they protect users from errors, program after optimisation could be more prone to errors under false promises - users are the side making warrants as well as taking consequences\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"Declaration within a switch block could possibly be skipped (and thus uninitialised) due to entry at upcoming case label.\"]=\"switch statement\",\
+\9[\"a(type definition of function pointer as follows)\\\
+typedef int (*funcptr)(int param1,int param2,const char *param3);\\\
+is(useful as a protocol that regulates what kind of function is accepted - a higher-order function like)\\\
+int foo(funcptr param);\\\
+will only accept (as argument) callback functions defined in the way specified by the type definition\"]=\"function pointer\",\
+\9[\"to(declare y with the type of what x points to)\\\
+typeof (*x) y;\\\
+to(declare y as an array of such values)\\\
+typeof (*x) y[4];\\\
+to(declare y as an array of pointers to characters)\\\
+typeof (typeof (char *)[4]) y;\\\
+which(is equivalent to the following traditional C declaration)\\\
+char *y[4];\\\
+to(see the usefulness of declaration with typeof - rewrite with these macros){\\\
+#define pointer(T) typeof(T *)\\\
+#define array(T, N) typeof(T [N])\\\
+}now(the declaration can be rewritten this way)\\\
+array (pointer (char), 4) y;\\\
+thus, array (pointer (char), 4) is the type of arrays of 4 pointers to char, which is self-explanatory\"]=\"pointer\",\
+\9[\"Execution within a switch statement falls through to the next case again and again until a break statement.\"]=\"switch statement\",\
+\9[\"Even when nested in a block, an ordinary label is visible throughout the whole function where it resides in.\"]=\"ordinary label\",\
+\9[\"modifying assignment expression, conditional expression with iftrue omitted and statement expression are means to avoid multiple evaluations of (identical) sub-expressions\"]=\"means to avoid multiple evaluations\\\\repetitive side effects\",\
+\9[\"Characters not representable with unicode character codes (universal character names) can be specified with \\\\octalcode or \\\\xhexadecimalcode escape sequences.\"]=\"character constants\",\
+\9[\"constantness(is not an ironclad protection against modifying the value - constant pointers can always be explicitly type converted to nonconstant pointers){\\\
+const double pi = 3.14159;\\\
+const double *constant_pointer;\\\
+double *ordinary_pointer;\\\
+constant_pointer=&pi;\\\
+ordinary_pointer=(double*)&pi;\\\
+constant_pointer=ordinary_pointer;\\\
+ordinary_pointer=(double*)constant_pointer;\\\
+}\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"Commas inside function-parameter\\\\argument lists, object initialisers\\\\constructors and among combined declarations are not comma operators, whose usage on these occasions must be enclosed in parentheses.\"]=\"comma\",\
+\9[\"Non-ascii unicode characters are limited to wide character\\\\string constants - they can appear directly or be specified with escape sequences (unicode character codes) in these constants.\"]=\"character constants\",\
+\9[\"Length of array (as normally seen used in square brackets of array declarations) is only meaningful as to allocating space for the array, or for sizeof and typeof - its omission is allowed elsewhere.\"]=\"function i\\\\o and assignments\",\
+\9[\"designated(array indices and structure fields\\\\members can appear in the same initialisation as demonstrated by example of an array of point structures)\\\
+struct point point_array[10]={[1].x=35,[4].z=32,[6].y=39};\"]=\"(designated) initialiser\",\
+\9[\"assume(such a declaration){\\\
+union packed_data{\\\
+long integer;\\\
+double float_point;\\\
+struct{\\\
+int *first,*second;\\\
+}two_pointers;\\\
+};\\\
+}to(create a value of such an union type, either cast to an alternative)\\\
+union packed_data data=(union packed_data)(long)5;\\\
+where(the cast must match exactly 1 of the alternatives, and which is equivalent to storing in a member of the union){\\\
+union packed_data data;\\\
+data.integer=5;\\\
+}or(use a constructor){\\\
+int x=2,y=3;\\\
+union packed_data data=(union packed_data){.two_pointers={&x,&y}};\\\
+}\"]=\"C object\",\
+\9[\"Structure assignment copies array fields' contents just as it copies all other fields, which makes it the only approach to operate on a whole array (within).\"]=\"C object\",\
+\9[\"comma operator stands for SEQUENTIAL execution of expressions\"]=\"comma\",\
+\9[\"to(artificially contrive a misaligned pointer){\\\
+int array_of_integers[]={1,2,3,4,5};\\\
+char *pointer_of_narrower_type=(char*)&array_of_integers[1];\\\
+int *misaligned_pointer=(int*)(1+pointer_of_narrower_type);\\\
+}\"]=\"pointer\",\
+\9[\"memory allocated via alloca is freed upon exit of (whole function body of) the caller while arrays of variable length (VLAs) are deallocated upon exiting current scope\"]=\"libc\",\
+\9[\"array(of 2 pointers to functions returning pointer to array of 3 int)\\\
+int (*(*x[2])())[3];\\\
+array(of 30 pointers to functions, each of which must accept two arguments and return type int **)\\\
+int **(*foo[30])(int,double);\"]=\"function pointer\",\
+\9[\"Array as parameter is arbitrary - will actually be a pointer to (zeroth element of) an array that already exists - and counts as one of those incomplete array types, on which sizeof cannot be allowed to operate, therefore sizeof is unable to obtain sizes of array parameters inside the function body, though it's still functional on array variables statically declared in file\\\\global scope.\"]=\"function i\\\\o and assignments\",\
+\9[\"Anywhere a statement is required, a block\\\\compound statement is allowed instead.\"]=\"statement in general\",\
+\9[\"if(all calls to the function will provide an array of a particular size, just specify size of the array to be static)\\\
+void clobber4(int array[static 20]);\\\
+this(promises that the function will always be called with an array of 20 elements, together with multi-dimensional array of variable length as parameter)\\\
+double maximum(int n,double a[][n]);\\\
+these make up the few special cases when lengths of array actually matter in parameters\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"Block following a function header is not treated as a statement - only a function body is allowed there - therefore unlike ordinary block comprised of 1 statement (where enclosing braces can be left out) a pair of braces are requisite for a function body no matter how few statements nest within.\"]=\"statement in general\",\
+\9[\"outermost operator other than pointer-dereference, member-access or array-element-reference operator renders an expression non-lvalue\"]=\"lvalues and operators that operate on them\",\
+\9[\"post-increments\\\\decrements are guaranteed to happen by next sequence point\"]=\"lvalues and operators that operate on them\",\
+\9[\"entries(of a jump table can be made offsets instead of addresses by subtracting one label from the others){\\\
+static const int array[]={&&foo- &&foo,&&bar- &&foo,&&hack- &&foo};\\\
+goto *(&&foo+array[i]);\\\
+}usage of offsets is preferable in shared libraries, as it obviates dynamic relocation of array elements - therefore the array can be read-only\"]=\"label as value\",\
+\9[\"a pointer declared with restrict - once initialised with addressof operator - disables access to the same memory location through the original variable that has been taken address of till exit of the scope where it's been declared\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"Scope of a static local variable is limited to the containing block too, except that its state persists through calls due to its storage being permanent.\"]=\"variable\",\
+\9[\"struct foo swap_Fields(struct foo bar){\\\
+return (struct foo){bar.second,bar.first};\\\
+}\"]=\"C object\",\
+\9[\"file-scope(variable declaration)\\\
+char **foo=(char *[]){ \\\"x\\\", \\\"y\\\", \\\"z\\\" };\\\
+is(equivalent to){\\\
+char *nameless_array[] = { \\\"x\\\", \\\"y\\\", \\\"z\\\" };\\\
+char **foo=&nameless_array[0];\\\
+}\"]=\"pointer\",\
+\9[\"non-designated(element values can be intermixed with designated indices in array initialisation, where expected ordering of array elements is followed so that)\\\
+int foo[10]={[3]=42,43,44,[7]=58};\\\
+is(same as)\\\
+int foo[10]={0,0,0,42,43,44,0,58,0,0};\"]=\"(designated) initialiser\",\
+\9[\"every process starts with memory zeroed, but don't count on the value of an uninitialised variable\"]=\"variable\",\
+\9[\"compound statement serves 2 purposes - to specify scope of local declarations or to place multiple statements where syntactically 1 statement is called for\"]=\"statement in general\",\
+\9[\"to specify a character constant using decimal use a cast (explicit type conversion) such as (unsigned char)27\"]=\"character constants\",\
+\9[\"operand of ++, -- or & must be lvalue\"]=\"lvalues and operators that operate on them\",\
+\9[\"to(give const field a value, either initialise the whole structure or make a pointer to structure point to an object whose corresponding field already has a value){\\\
+struct simple{int integer;};\\\
+struct simple_read_only{const int integer;};\\\
+struct simple instance={1};\\\
+struct simple *pointer1=&instance;\\\
+struct simple_read_only *pointer2=(struct simple_read_only*)&instance;\\\
+pointer1->integer=2;\\9//Okay\\\
+pointer2->integer=3;\\9//Error!\\\
+}any const field in a structure type renders assignment impossible for initialised structures of that type - assignment on structures works by assignment of structures' fields one by one\"]=\"C object\",\
+\9[\"feeding args to params of a function and returning results from a function are like assignments - they undergo type conversion if possible\"]=\"function i\\\\o and assignments\",\
+\9[\"a complex statement contains 1 or more components that are nested statements - each such component must consist of one and only one statement\"]=\"statement in general\",\
+\9[\"purely simple assignment expressions nest without parentheses\"]=\"function i\\\\o and assignments\",\
+\9[\"A function parameter is in fact a local variable and initialised to whatever value passed in to the function call as argument.\"]=\"function i\\\\o and assignments\",\
+\9[\"Unlike ordinary declarations, parameters in (parameter list of) a function declaration or function-definition header can't be combined - they are positional.\"]=\"comma\",\
+\9[\"Cases in a switch statement can be nested within another execution-control construct say a do-while statement.\"]=\"switch statement\",\
+\9[\"an ordinary label can be placed before any statement - therefore to place it right before the end of a block or a declaration, append a null statement (;) to it\"]=\"ordinary label\",\
+\9[\"pointer arithmetics can be performed on pointer-to-constant types - such a pointer can be re-assigned through modifying assignment or increment\\\\decrement save dereferenced, left side of an assignment\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"A pointer passed in to a function call as argument counts as a value, too, which abides perfectly by the call-by-value nature of function calls, though the memory location it points to achieves call by reference in effect.\"]=\"function i\\\\o and assignments\",\
+\9[\"note(the place of type qualifiers - forward placement specifies quality of members\\\\elements or the referenced while nested placement specifies quality of decorated variable itself)\\\
+clobber4(data+1);\\\
+passes(in an array that starts at element 1 of data and the effect is to zero data[5] instead)\\\
+void clobber4(int array[const 20]);\\\
+makes(the array parameter equivalent to a constant pointer to an int - 20 has no effect at all)\\\
+void clobber4(int array1[restrict 10],int array2[restrict 10]);\\\
+promises(that callers will not pass in the same array to more than 1 restrict array parameters)\\\
+void process_data(const char *in,char *restrict out,size_t size);\\\
+assures that the array out points to does not overlap with the array in points to\"]=\"qualifiers&specifiers in variable declaration\",\
+\9[\"Multiple statements placed inside a block form a compound statement.\"]=\"statement in general\",\
+\9[\"if({\\\
+char *nameless_array[] = { \\\"x\\\", \\\"y\\\", \\\"z\\\" };\\\
+char **foo=nameless_array;\\\
+char ***bar=&foo;\\\
+}){\\\
+foo==nameless_array;\\\
+*(*bar)[1]==*nameless_array[1];\\\
+}\"]=\"pointer\",\
+\9[\"In terms of prototyping, esp. possible argument types of the function pointed to, a function pointer declaration is the same as a function declaration.\"]=\"function pointer\",\
+\9[\"expression(used to initialise a range of elements is evaluated only once, but the same element could be initialised more than once, therefore){\\\
+int foo(void);\\\
+int array[]={[0 ... 99]=foo(),[19 ... 29]=1};\\\
+}will initialise all elements except from the 20th till the 30th elements to the same value\"]=\"(designated) initialiser\",\
+\9[\"placing(assignment expressions in a loop test like)\\\
+while(++f<100);\\\
+will actually involve f in the loop - f will increase by 1 for each loop cycle because loop test is evaluated each cycle\"]=\"flexibility of a quirky C\",\
+\9[\"A structure or union without a type tag is useful only in some special contexts, such as inside a typedef or another structure\\\\union.\"]=\"C object\"\
 }\
 local k=require(module_name).c_UpBinds.dual_Capable_Map{\
-}\
-local j=require(module_name).c_UpBinds.dual_Capable_Map{\
-}\
-local i=require(module_name).c_UpBinds.dual_Capable_Map{\
-}\
-local h=require(module_name).c_UpBinds.dual_Capable_Map{\
 \9[\"表格的实质为对应关系——将多维表格按1维铺展开、合并单元格用重复内容填充处理，每1行即为1条对应关系、1个所谓维度“交叉点”——对此对应关系进行逐级排序后合并单元格就能一睹对应关系的树林\\\
 总计、备注等运算应视作所涉及“交叉点”的集合，仅针对当前二维表格的构型才有意义\\\
 二维表格表头为维度、数据区域┛（包括行标、列标和数据）分属三个维度坐标、数据区域每一格为坐标值\\\
 含多级表头的二维表格实质为铺展开的对应关系unpivoted与二维表格pivoted的混合——多级行、列标为前者，数据区域为后者\"]=\"excel\"\
 }\
+local j=require(module_name).c_UpBinds.dual_Capable_Map{\
+}\
+local i=require(module_name).c_UpBinds.dual_Capable_Map{\
+\9[\"有序分组组合的分布与总数\"]=\"有序分组组合\",\
+\9[\"approach to factorisation of abx²+(ad+bc)xy+cdy² alike integral expressions\"]=\"factorisation\",\
+\9[\"一个n边形共有多少条对角线？\"]=\"有序分组组合\",\
+\9[\"已知f₂(x)=ax+b，若f₁(m)=f₁(n+m)，求函数f₁(f₂(x))一对可能的等值对应x值所需满足的规律\"]=\"抽象函数变换\",\
+\9[\"平面几何证明、解题重要手段\"]=\"methodological thread\",\
+\9[\"approach to factorisation of abcx³+(bcd+ace+abf)x²y+(cde+aef+bdf)xy²+defy³ alike integral expressions\"]=\"factorisation\",\
+\9[\"勾股数的求法\"]=\"解直角三角形\",\
+\9[\"命题的构成与判断\"]=\"逻辑\",\
+\9[\"代数证明、解题意识\"]=\"methodological thread\",\
+\9[\"已知条件不全——除了点在函数对应图像上——的解题方法\"]=\"methodological thread\",\
+\9[\"余弦定理\"]=\"解斜三角形\",\
+\9[\"正弦定理\"]=\"解斜三角形\"\
+}\
+local h=require(module_name).c_UpBinds.dual_Capable_Map{\
+\9[\"对数运算性质\"]=\"illustrated\",\
+\9[\"一元二次方程配方法推导求根公式\"]=\"illustrated\",\
+\9[\"如何区别、理解单位转换与进制转换？\"]=\"speculation\",\
+\9[\"如何找到一个角度，使得更高维度能以夹角两两相同的方式均匀分布在当前维度？\"]=\"speculation\"\
+}\
 local g=require(module_name).c_UpBinds.dual_Capable_Map{\
 }\
 local f=require(module_name).c_UpBinds.dual_Capable_Map{\
-\9[\"m×n维的有序分组组合总数为mⁿ——其中m为可能状态数（很明显m=2时两互斥状态一般为出现、不出现）或分组数（任一分组可暂时被分配为0），n为元素总数——含n个元素的集合，其所有子集共有2ⁿ个，它等于Cₙ⁰+Cₙ¹+Cₙ²+...+Cₙⁿ\"]=\"有序分组组合的分布与总数\",\
-\9[\"一个顶点与所有其它顶点的连线有n-1条，除去构成多边形的边的两条——n个顶点共有n(n-3)条，但每条被数了两遍——故一个n边形共有n(n-3)/2条对角线\"]=\"一个n边形共有多少条对角线？\",\
-\9[\"三角形三个内角的角平分线交于一点——为三角形的内心、至三角形三条边的距离相等、等于内切圆的半径\"]=\"平面几何特征、推断\",\
-\9[\"两个数的积为定值则当且仅当两个数相等时它们的算术平均数达到最小（等于它们的几何平均数）\"]=\"算术平均数与几何平均数的关系\",\
-\9[\"三角形一个内角和与之不相邻的两个外角的角平分线交于一点、至三角形三条边的距离相等\"]=\"平面几何特征、推断\",\
-\9[\"圆内接四边形的对角互补\"]=\"平面几何特征、推断\",\
-\9[\"原命题p=>q与逆否命题非q=>非p同真同假，逆命题q=>p与否命题非p=>非q同真同假——两对命题真假相互独立\"]=\"命题的构成与判断\",\
-\9[\"已知抛物线上任意三点坐标，通常设函数解析式为一般式（或三点式）\"]=\"如何确定二次函数解析式\",\
-\9[\"三角形的外角等于与它不相邻的两个内角的和\"]=\"平面几何特征、推断\",\
-\9[\"a   d=bcd                             abcx³+(bcd+ace+abf)x²y+(cde+aef+bdf)xy²+defy³\\\
-| × |= +              cde                                  ||\\\
-b   e=ace=bcd+ace+abf  +                          (ax+dy)(bx+ey)(cx+fy)\\\
-| × |= +              aef=cde+aef+bdf\\\
-c   f=abf              +\\\
-     =                bdf\\\
-cross&bar multiplication\"]=\"approach to factorisation of abcx³+(bcd+ace+abf)x²y+(cde+aef+bdf)xy²+defy³ alike integral expressions\",\
-\9[\"Label If Any\"]=l,\
-\9[\"弧度为l/r=2π×n°/360°\"]=\"平面几何特征、推断\",\
-\9[\"对角线互相平分的四边形是平行四边形\"]=\"平面几何特征、推断\",\
-\9[\"已知抛物线顶点坐标，通常设函数解析式为顶点式（或配方式）\"]=\"如何确定二次函数解析式\",\
-\9[\"三角形三条中线交于一点——为三角形的重心、在平面坐标系中其任一坐标等于三角形三个顶点对应坐标的平均数\"]=\"平面几何特征、推断\",\
+\9[\"Python\"]=j,\
+\9[\"Threads\"]=k,\
+\9[\"C\\\\C++\"]=l,\
+\9[\"A∪B is equivalent to A is true or B is true when A is false - latter expression is redundant and obviated by former\"]=\"logical or\",\
+\9[\"且置0\\\
+或置1\\\
+排斥或同0异1\"]=\"bitwise operations\",\
+\9[\"sign_bit=1&(integer>>(bit_depth-1))\\\
+if sign_bit~=0 then\\\
+arithmetically_shifted_integer=logically_shifted_integer|((-1)<<(bit_depth-shift_count))\\\
+end\"]=\"arithmetic right shift\",\
+\9[\"Lua\"]=m\
+}\
+local e=require(module_name).c_UpBinds.dual_Capable_Map{\
+\9[\"Label If Any\"]=h,\
 \9[\"代数式变幻的中间形式可能更利于证明或解题，所以：\\\
 避免盲目化解、转换单一代数式至最终形式；\\\
 两头开工交会于某一等价条件\"]=\"代数证明、解题意识\",\
-\9[\"直角三角形斜边的中线等于斜边的一半\"]=\"平面几何特征、推断\",\
-\9[\"若对于一次函数y=k₁x+b₁和y=k₂x+b₂(k₁,k₂≠0)有k₁·k₂=-1，则两函数对应图像互相垂直。\"]=\"两个一次函数对应图像互相垂直的条件\",\
+\9[\"位似图形上任意一对对应点到位似中心的距离之比等于位似比\"]=\"平面几何特征、推断\",\
+\9[\"若将二次函数解析式y=ax²+bx+c,a≠0由一般式转化为顶点式y=a(x-h)²+k,a≠0，则a决定了抛物线的形状、大小，h、k决定了抛物线的位置，(h,k)为抛物线顶点坐标\"]=\"如何决定二次函数对应几何图像的形状、大小及位置？\",\
+\9[\"对角互补的四边形四个顶点在同一个圆上\"]=\"平面几何特征、推断\",\
+\9[\"从圆外一点引圆的两条切线，它们的切线长相等，此点和圆心的连线平分两条切线的夹角\"]=\"平面几何特征、推断\",\
+\9[\"设m=ax+b则f₁(f₂(x))=f₁(ax+b)=f₁(n+ax+b)=f₁(a(x+n/a)+b)=f₁(f₂(x+n/a))\"]=\"已知f₂(x)=ax+b，若f₁(m)=f₁(n+m)，求函数f₁(f₂(x))一对可能的等值对应x值所需满足的规律\",\
+\9[\"logₐ(M×N)=logₐM+logₐN\\\
+——————\\\
+    M             \\\
+logₐ-=logₐM--logₐN\\\
+    N             \\\
+——————\\\
+      n n      \\\
+log  N =-×logₐN\\\
+   aᵐ   m      \\\
+——————\\\
+换底公式及推论：\\\
+      logₐN \\\
+logₑN=-----;\\\
+      logₐe \\\
+logₑh×logₕd=logₑd;\\\
+logₑh×logₐe=logₐh\\\
+以上所有底数大于0且不等于1、真数大于0\"]=\"对数运算性质\",\
+\9[\"1   -1   +1   -6   +6   -2   +2   -3   +3=5×3      5x²+13xy-6y²\\\
+  ×   or   or   or   or   or   or   or     + =13       ||\\\
+5   +6   -6   +1   -1   +3   -3   +2   -2=1×(-2)   (x+3y)(5x-2y)\\\
+cross multiplication\"]=\"approach to factorisation of abx²+(ad+bc)xy+cdy² alike integral expressions\",\
+\9[\"三角形的外角等于与它不相邻的两个内角的和\"]=\"平面几何特征、推断\",\
+\9[\"反比例函数可视作相应象限内面积为比例系数绝对值|k|的所有矩形与原点对角顶点的集合\"]=\"反比例函数比例系数的几何意义\",\
+\9[\"m×n维的有序分组组合总数为mⁿ——其中m为可能状态数（很明显m=2时两互斥状态一般为出现、不出现）或分组数（任一分组可暂时被分配为0），n为元素总数——含n个元素的集合，其所有子集共有2ⁿ个，它等于Cₙ⁰+Cₙ¹+Cₙ²+...+Cₙⁿ\"]=\"有序分组组合的分布与总数\",\
+\9[\"一条弧所对应的所有圆周角均等于对应同一条弧的圆心角的一半\"]=\"平面几何特征、推断\",\
+\9[\"若对于一元二次方程ax²+bx+c=0,a≠0有b²-4ac≥0，则其实数根x₁,x₂满足x₁+x₂=-b/a,x₁x₂=c/a。\"]=\"一元二次方程判别式和根与系数的关系\",\
+\9[\"设此点坐标为(t,f(t))\"]=\"已知条件不全——除了点在函数对应图像上——的解题方法\",\
+\9[\"已知抛物线上任意三点坐标，通常设函数解析式为一般式（或三点式）\"]=\"如何确定二次函数解析式\",\
 \9[\"   2        \\\
 a×x +b×x+c=0\\\
 ——————\\\
@@ -421,50 +709,8 @@ Anyway x=    b --4×a×c,a≠0\\\
 ——————\\\
  2            \\\
 b --4×a×c<0无实根\"]=\"一元二次方程配方法推导求根公式\",\
-\9[\"bᵐ÷bⁿ=bᵐ×b⁻ⁿ=bᵐ⁻ⁿ\"]=\"指数幂的运算性质\",\
-\9[\"设m=ax+b则f₁(f₂(x))=f₁(ax+b)=f₁(n+ax+b)=f₁(a(x+n/a)+b)=f₁(f₂(x+n/a))\"]=\"已知f₂(x)=ax+b，若f₁(m)=f₁(n+m)，求函数f₁(f₂(x))一对可能的等值对应x值所需满足的规律\",\
-\9[\"logₐ(M×N)=logₐM+logₐN\\\
-——————\\\
-    M             \\\
-logₐ-=logₐM--logₐN\\\
-    N             \\\
-——————\\\
-      n n      \\\
-log  N =-×logₐN\\\
-   aᵐ   m      \\\
-——————\\\
-换底公式及推论：\\\
-      logₐN \\\
-logₑN=-----;\\\
-      logₐe \\\
-logₑh×logₕd=logₑd;\\\
-logₑh×logₐe=logₐh\\\
-以上所有底数大于0且不等于1、真数大于0\"]=\"对数运算性质\",\
-\9[\"三角形周长与内切圆半径乘积的一半等于这个三角形的面积\"]=\"平面几何特征、推断\",\
-\9[\"邻补角、对顶角、同位角、内错角、同旁内角、外角\"]=\"平面几何特征、推断\",\
-\9[\"对任意三角形有b²=a²+c²-2ac×cosB——余弦定理是勾股定理的推广\"]=\"余弦定理\",\
-\9[\"一条弧所对应的所有圆周角均等于对应同一条弧的圆心角的一半\"]=\"平面几何特征、推断\",\
-\9[\"Class 1\"]=m,\
-\9[\"对任意三角形有a/sinA=b/sinB=c/sinC\"]=\"正弦定理\",\
-\9[\"更高维度的维度数若为当前维度象限数的约数情况则较为理想\"]=\"如何找到一个角度，使得更高维度能以夹角两两相同的方式均匀分布在当前维度？\",\
-\9[\"同弧或等弧所对应的所有圆周角均相等\"]=\"平面几何特征、推断\",\
-\9[\"若对于一元二次方程ax²+bx+c=0,a≠0有b²-4ac≥0，则其实数根x₁,x₂满足x₁+x₂=-b/a,x₁x₂=c/a。\"]=\"一元二次方程判别式和根与系数的关系\",\
-\9[\"两条直线被一组平行线所截得的对应线段成比例\"]=\"平面几何特征、推断\",\
-\9[\"不在同一条直线上的三个点确定一个圆\"]=\"平面几何特征、推断\",\
-\9[\"弧长l=2πr×n°/360°；\\\
-扇形面积S=lr/2；\\\
-已知n、r、l、S中任意二者即可求得其余二者\"]=\"平面几何特征、推断\",\
-\9[\"(a,b)与(b,-a)分别是直线ax+by+c=0（一般式）的一个法向量和一个方向向量\"]=\"直线的方程所蕴含的方向信息\",\
-\9[\"已知抛物线与x轴的两个交点坐标或与x轴的一个交点坐标和对称轴，通常设函数解析式为交点式（或两根式）：\\\
-y=a(x-x₁)(x-x₂),a≠0\"]=\"如何确定二次函数解析式\",\
-\9[\"(a/b)ᵐ=(a×b⁻¹)ᵐ=aᵐ×b⁻ᵐ=aᵐ/bᵐ\"]=\"指数幂的运算性质\",\
-\9[\"设此点坐标为(t,f(t))\"]=\"已知条件不全——除了点在函数对应图像上——的解题方法\",\
-\9[\"p=>q且q≠>p则p成立为q成立的充分不必要条件、q成立为p成立的必要不充分条件——p<=>q则p成立、q成立互为充要条件\"]=\"命题的构成与判断\",\
-\9[\"二次函数y=ax²+bx+c配方先化为y=a(x²+bx/a)+c(a≠0)的形式\\\
-然后在括号内加减(b/2a)²，即y=a[x²+bx/a+(b/2a)²-(b/2a)²]+c,a≠0\\\
-最后化为y=a[x-(-b/2a)]²+(4ac-b²)/4a,a≠0得顶点坐标为(-b/2a,(4ac-b²)/4a)\\\
-也可使用对称点法——若已知与x轴平行的任意一条直线与抛物线的两个交点坐标，则连接它们所得线段的垂直平分线即为对称轴\"]=\"二次函数对称轴和顶点坐标的求法\",\
-\9[\"夹在两条平行线间的平行线段相等\"]=\"平面几何特征、推断\",\
+\9[\"两个数的和为定值则当且仅当两个数相等时它们的几何平均数达到最大（等于它们的算术平均数）\"]=\"算术平均数与几何平均数的关系\",\
+\9[\"四边形、矩形、菱形、正方形内嵌的中点四边形依次分别为平行四边形、菱形、矩形、正方形\"]=\"平面几何特征、推断\",\
 \9[\"诸如度、分、秒与IPv4地址等表示方法可一定程度上理解为用十进制表示的60进制3位数与256进制4位数\\\
 单位转换可一定程度上理解为将某进制下多位数强行压缩至某一位，与用3.5628万表示35628同理——只不过后者单位转换率恰好是进制数的倍数，直接移动小数点即可，无需再作比例缩放\\\
 用进制方法表示是由自然而然、均匀铺开一个值到各位，使得每位数均不超过进制数且为整数而得——如上相同例子也可强制去均匀化、表示为2.3万12.5千1百2.8十——从这种意义上讲进制表示方法的个十百千每一位亦可视作单位，但此做法不符合进制的标准表示方法\\\
@@ -474,61 +720,78 @@ y=a(x-x₁)(x-x₂),a≠0\"]=\"如何确定二次函数解析式\",\
 ...\\\
 目标进制千位=（当前进制表示的值%目标进制数^4-当前进制表示的值%目标进制数^3）/目标进制数^3=（当前进制表示的值%目标进制数^4-已得出的百位×目标进制数^2-已得出的十位×目标进制数-已得出的个位）/目标进制数^3\\\
 的除、余法模式运算——如果愿意直接作目标进制乘、加法则相对简单\"]=\"如何区别、理解单位转换与进制转换？\",\
-\9[\"若a>1、为奇数，b,c是两个连续的自然数，且a²=b+c，则a,b,c是一组勾股数\"]=\"勾股数的求法\",\
+\9[\"三角形中位线与第三条边的中线互相平分\"]=\"平面几何特征、推断\",\
+\9[\"对任意三角形有b²=a²+c²-2ac×cosB——余弦定理是勾股定理的推广\"]=\"余弦定理\",\
+\9[\"直角三角形斜边的中线等于斜边的一半\"]=\"平面几何特征、推断\",\
 \9[\"∵(bᵐ′ⁿ)ⁿ=b⁽ᵐ′ⁿ⁾ˣⁿ=bᵐ\\\
 ∴bᵐ′ⁿ=ⁿ√bᵐ\"]=\"指数幂的运算性质\",\
-\9[\"两个数的和为定值则当且仅当两个数相等时它们的几何平均数达到最大（等于它们的算术平均数）\"]=\"算术平均数与几何平均数的关系\",\
-\9[\"若将二次函数解析式y=ax²+bx+c,a≠0由一般式转化为顶点式y=a(x-h)²+k,a≠0，则a决定了抛物线的形状、大小，h、k决定了抛物线的位置，(h,k)为抛物线顶点坐标\"]=\"如何决定二次函数对应几何图像的形状、大小及位置？\",\
-\9[\"-α、180°±α和360°-α的三角函数值等于α的同名函数值，之前加上将α当作锐角时原函数值的符号\"]=\"正弦、余弦的诱导公式\",\
-\9[\"三角形三条边的垂直平分线交于一点——为三角形的外心、至三角形三个顶点的距离相等、等于外接圆的半径，视三角形为锐角、直角还是钝角三角形依次分别位于三角形内部、斜边终点上、外部\"]=\"平面几何特征、推断\",\
-\9[\"反比例函数可视作相应象限内面积为比例系数绝对值|k|的所有矩形与原点对角顶点的集合\"]=\"反比例函数比例系数的几何意义\",\
+\9[\"已知抛物线顶点坐标，通常设函数解析式为顶点式（或配方式）\"]=\"如何确定二次函数解析式\",\
 \9[\"作辅助线：\\\
 最短距离问题——利用轴对称作出起点或终点关于折返直线的对称点，根据“两点之间线段最短”来解决\"]=\"平面几何证明、解题重要手段\",\
-\9[\"同圆或等圆中两个圆心角、两条弧或两条弦中有一组量相等，这组量所对应的其余各组量也分别相等\"]=\"平面几何特征、推断\",\
-\9[\"位似图形上任意一对对应点到位似中心的距离之比等于位似比\"]=\"平面几何特征、推断\",\
+\9[\"bᵐ÷bⁿ=bᵐ×b⁻ⁿ=bᵐ⁻ⁿ\"]=\"指数幂的运算性质\",\
+\9[\"原命题p=>q与逆否命题非q=>非p同真同假，逆命题q=>p与否命题非p=>非q同真同假——两对命题真假相互独立\"]=\"命题的构成与判断\",\
+\9[\"b⁻⁽ᵐ′ⁿ⁾=1/bᵐ′ⁿ(a>0,b>0)\"]=\"指数幂的运算性质\",\
+\9[\"三角形一个内角和与之不相邻的两个外角的角平分线交于一点、至三角形三条边的距离相等\"]=\"平面几何特征、推断\",\
+\9[\"相似三角形对应线段（对应高、对应中线、对应角平分线等）的比等于相似比\"]=\"平面几何特征、推断\",\
+\9[\"若a>1、为奇数，b,c是两个连续的自然数，且a²=b+c，则a,b,c是一组勾股数\"]=\"勾股数的求法\",\
+\9[\"(a,b)与(b,-a)分别是直线ax+by+c=0（一般式）的一个法向量和一个方向向量\"]=\"直线的方程所蕴含的方向信息\",\
+\9[\"邻补角、对顶角、同位角、内错角、同旁内角、外角\"]=\"平面几何特征、推断\",\
+\9[\"p=>q且q≠>p则p成立为q成立的充分不必要条件、q成立为p成立的必要不充分条件——p<=>q则p成立、q成立互为充要条件\"]=\"命题的构成与判断\",\
 \9[\"满足以下任意两个条件的直线必然满足另外一条：\\\
 垂直于切线；\\\
 过切点；\\\
 过圆心\"]=\"平面几何特征、推断\",\
-\9[\"四边形、矩形、菱形、正方形内嵌的中点四边形依次分别为平行四边形、菱形、矩形、正方形\"]=\"平面几何特征、推断\",\
-\9[\"对角互补的四边形四个顶点在同一个圆上\"]=\"平面几何特征、推断\",\
-\9[\"更高维度的维度数若为当前维度或维度数、或象限数的倍数，则找到的均匀分布方式并不理想——对于任一维度会存在一对位维度与其反向重合\"]=\"如何找到一个角度，使得更高维度能以夹角两两相同的方式均匀分布在当前维度？\",\
-\9[\"b⁻⁽ᵐ′ⁿ⁾=1/bᵐ′ⁿ(a>0,b>0)\"]=\"指数幂的运算性质\",\
-\9[\"1   -1   +1   -6   +6   -2   +2   -3   +3=5×3      5x²+13xy-6y²\\\
-  ×   or   or   or   or   or   or   or     + =13       ||\\\
-5   +6   -6   +1   -1   +3   -3   +2   -2=1×(-2)   (x+3y)(5x-2y)\\\
-cross multiplication\"]=\"approach to factorisation of abx²+(ad+bc)xy+cdy² alike integral expressions\",\
-\9[\"三角形中位线与第三条边的中线互相平分\"]=\"平面几何特征、推断\",\
+\9[\"已知抛物线与x轴的两个交点坐标或与x轴的一个交点坐标和对称轴，通常设函数解析式为交点式（或两根式）：\\\
+y=a(x-x₁)(x-x₂),a≠0\"]=\"如何确定二次函数解析式\",\
+\9[\"若对于一次函数y=k₁x+b₁和y=k₂x+b₂(k₁,k₂≠0)有k₁·k₂=-1，则两函数对应图像互相垂直。\"]=\"两个一次函数对应图像互相垂直的条件\",\
+\9[\"同弧或等弧所对应的所有圆周角均相等\"]=\"平面几何特征、推断\",\
+\9[\"三角形周长与内切圆半径乘积的一半等于这个三角形的面积\"]=\"平面几何特征、推断\",\
+\9[\"三角形三条中线交于一点——为三角形的重心、在平面坐标系中其任一坐标等于三角形三个顶点对应坐标的平均数\"]=\"平面几何特征、推断\",\
+\9[\"弧度为l/r=2π×n°/360°\"]=\"平面几何特征、推断\",\
+\9[\"二次函数y=ax²+bx+c配方先化为y=a(x²+bx/a)+c(a≠0)的形式\\\
+然后在括号内加减(b/2a)²，即y=a[x²+bx/a+(b/2a)²-(b/2a)²]+c,a≠0\\\
+最后化为y=a[x-(-b/2a)]²+(4ac-b²)/4a,a≠0得顶点坐标为(-b/2a,(4ac-b²)/4a)\\\
+也可使用对称点法——若已知与x轴平行的任意一条直线与抛物线的两个交点坐标，则连接它们所得线段的垂直平分线即为对称轴\"]=\"二次函数对称轴和顶点坐标的求法\",\
+\9[\"两个数的积为定值则当且仅当两个数相等时它们的算术平均数达到最小（等于它们的几何平均数）\"]=\"算术平均数与几何平均数的关系\",\
+\9[\"更高维度的维度数若为当前维度象限数的约数情况则较为理想\"]=\"如何找到一个角度，使得更高维度能以夹角两两相同的方式均匀分布在当前维度？\",\
+\9[\"圆内接四边形的对角互补\"]=\"平面几何特征、推断\",\
+\9[\"-α、180°±α和360°-α的三角函数值等于α的同名函数值，之前加上将α当作锐角时原函数值的符号\"]=\"正弦、余弦的诱导公式\",\
+\9[\"a   d=bcd                             abcx³+(bcd+ace+abf)x²y+(cde+aef+bdf)xy²+defy³\\\
+| × |= +              cde                                  ||\\\
+b   e=ace=bcd+ace+abf  +                          (ax+dy)(bx+ey)(cx+fy)\\\
+| × |= +              aef=cde+aef+bdf\\\
+c   f=abf              +\\\
+     =                bdf\\\
+cross&bar multiplication\"]=\"approach to factorisation of abcx³+(bcd+ace+abf)x²y+(cde+aef+bdf)xy²+defy³ alike integral expressions\",\
 \9[\"具备以下任意两个条件的直线必然具备其余三条：\\\
 经过圆心；\\\
 垂直于弦；\\\
 平分弦（被平分的弦不是直径）；\\\
 平分弦所对应的优弧；\\\
 平分弦所对应的劣弧\"]=\"平面几何特征、推断\",\
+\9[\"三角形三条边的垂直平分线交于一点——为三角形的外心、至三角形三个顶点的距离相等、等于外接圆的半径，视三角形为锐角、直角还是钝角三角形依次分别位于三角形内部、斜边终点上、外部\"]=\"平面几何特征、推断\",\
+\9[\"同圆或等圆中两个圆心角、两条弧或两条弦中有一组量相等，这组量所对应的其余各组量也分别相等\"]=\"平面几何特征、推断\",\
+\9[\"三角形三个内角的角平分线交于一点——为三角形的内心、至三角形三条边的距离相等、等于内切圆的半径\"]=\"平面几何特征、推断\",\
+\9[\"Class 1\"]=i,\
+\9[\"夹在两条平行线间的平行线段相等\"]=\"平面几何特征、推断\",\
+\9[\"更高维度的维度数若为当前维度或维度数、或象限数的倍数，则找到的均匀分布方式并不理想——对于任一维度会存在一对位维度与其反向重合\"]=\"如何找到一个角度，使得更高维度能以夹角两两相同的方式均匀分布在当前维度？\",\
+\9[\"一个顶点与所有其它顶点的连线有n-1条，除去构成多边形的边的两条——n个顶点共有n(n-3)条，但每条被数了两遍——故一个n边形共有n(n-3)/2条对角线\"]=\"一个n边形共有多少条对角线？\",\
 \9[\"平行四边形的对角线互相平分\"]=\"平面几何特征、推断\",\
-\9[\"从圆外一点引圆的两条切线，它们的切线长相等，此点和圆心的连线平分两条切线的夹角\"]=\"平面几何特征、推断\",\
+\9[\"(a/b)ᵐ=(a×b⁻¹)ᵐ=aᵐ×b⁻ᵐ=aᵐ/bᵐ\"]=\"指数幂的运算性质\",\
 \9[\"三角形的三边关系：\\\
 任意两边的和大于第三边；\\\
 任意两边的差小于第三边\"]=\"平面几何特征、推断\",\
-\9[\"相似三角形对应线段（对应高、对应中线、对应角平分线等）的比等于相似比\"]=\"平面几何特征、推断\"\
-}\
-local e=require(module_name).c_UpBinds.dual_Capable_Map{\
-\9[\"sign_bit=1&(integer>>(bit_depth-1))\\\
-if sign_bit~=0 then\\\
-arithmetically_shifted_integer=logically_shifted_integer|((-1)<<(bit_depth-shift_count))\\\
-end\"]=\"arithmetic right shift\",\
-\9[\"A∪B is equivalent to A is true or B is true when A is false - latter expression is redundant and obviated by former\"]=\"logical or\",\
-\9[\"Threads\"]=h,\
-\9[\"C\\\\C++\"]=i,\
-\9[\"且置0\\\
-或置1\\\
-排斥或同0异1\"]=\"bitwise operations\",\
-\9[\"Python\"]=j,\
-\9[\"Lua\"]=k\
+\9[\"弧长l=2πr×n°/360°；\\\
+扇形面积S=lr/2；\\\
+已知n、r、l、S中任意二者即可求得其余二者\"]=\"平面几何特征、推断\",\
+\9[\"不在同一条直线上的三个点确定一个圆\"]=\"平面几何特征、推断\",\
+\9[\"两条直线被一组平行线所截得的对应线段成比例\"]=\"平面几何特征、推断\",\
+\9[\"对任意三角形有a/sinA=b/sinB=c/sinC\"]=\"正弦定理\",\
+\9[\"对角线互相平分的四边形是平行四边形\"]=\"平面几何特征、推断\"\
 }\
 local d=require(module_name).c_UpBinds.dual_Capable_Map{\
-\9[\"Coding\"]=e,\
-\9[\"Mathematics\"]=f,\
+\9[\"Mathematics\"]=e,\
+\9[\"Coding\"]=f,\
 \9[\"disambiguity\"]=g\
 }\
 return d"}
@@ -2858,7 +3121,10 @@ if rows+2*something_that_counts<idx1 then
 break
 end
 end
-local intervals,misalignment1,gen_func,scan={},{},pairs(identical_row_map1),nil
+local misalignment1
+if identical_row_map1 then
+local intervals,gen_func,scan
+misalignment1,intervals,gen_func,scan={},{},pairs(identical_row_map1),nil
 repeat
 local lineno1,probe2,probe1
 scan,lineno1=gen_func(nil,scan)
@@ -2891,8 +3157,10 @@ end
 misalignment1[-1],misalignment1[-2]=nil,nil
 ::continue::
 until scan==nil
-intervals,gen_func={},pairs(identical_row_map2)
+end
 local misalignment2={}
+if identical_row_map2 then
+local intervals,gen_func,scan={},pairs(identical_row_map2),nil
 repeat
 local lineno2,probe1,probe2
 scan,lineno2=gen_func(nil,scan)
@@ -2925,7 +3193,9 @@ end
 misalignment2[-1],misalignment2[-2]=nil,nil
 ::continue::
 until scan==nil
+end
 local unnecessary
+if misalignment1 then
 for k3,v3 in next,misalignment1 do
 local symmetrical
 if type(v3)=="table"then
@@ -2957,6 +3227,7 @@ if symmetrical then
 misalignment2[k3]=nil
 end
 end
+end
 for k3,v3 in next,misalignment2 do
 if type(v3)=="table"then
 print("Lines from "..(v3[1]<0 and v3[4]or v3[2]+v3[4]).." till "..(v3[1]<0 and v3[3]+v3[4]or v3[2]+v3[3]+v3[4]).." in "..k1.." of "..compare1.root_path.." and lines from "..(v3[1]<0 and v3[2]+v3[4]or v3[4]).." till "..(v3[1]<0 and v3[2]+v3[3]+v3[4]or v3[3]+v3[4]).." in "..k2.." of "..compare2.root_path.." have been misaligned!")
@@ -2968,7 +3239,7 @@ if not unnecessary then
 unnecessary=true
 end
 end
-if not unnecessary and row_based_diff then
+if(identical_row_map1 or identical_row_map2)and not unnecessary and row_based_diff then
 for idx=1,#row_based_diff do
 print("Line "..row_based_diff[idx].." in "..k1.." of "..compare1.root_path.." and "..k2.." of "..compare2.root_path.." are different respectively!")
 end
@@ -3996,8 +4267,8 @@ debug.setmetatable(consolidate_File,consolidate_File)
 
 
 local interface={
-version=1.6953125,
-renewed=1795838400,
+version=1.7109375,
+renewed=1796097600,
 ["Pointers in Practice"]="Deeming certain parameters tables or refering to pre-specific upvalues are the only 2 approaches to dynamic, alterable values determined at each function-invoke time.",
 replicate=replicate,
 zip=zip,
@@ -4026,8 +4297,8 @@ consolidate_File=consolidate_File
 --a few declarations:
 do
 local status="ready for run";
-local digestH=-1773735075779124315;
-local digestM=243753186;
+local digestH=-6944240976350532470;
+local digestM=72972388;
 local required_name,find_self,where=...
 if os.getenv("ANDROID_ROOT")=="/system"then
 where=find_self:match("^(.-/)[^/]+$")
@@ -5247,10 +5518,10 @@ warn("Internal DataBase Error: Pair - ",tostring(names[navigate[idx]])," and ",c
 goto continue
 end
 if(directive:find("delete%s-k")==1 and orientation)or(directive:find("delete%s-v")==1 and not orientation)then
-pointer[1+#pointer]=value
 pointer[key]=nil
-catalogue[1+#catalogue]=site.."[1+#"..site.."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
+pointer[1+#pointer]=value
 catalogue[1+#catalogue]=site.."["..(orientation and("%q"):format(key)or disambiguous or(ambiguous and("%q"):format(key)or site.."["..("%q"):format(value).."]")).."]=nil"
+catalogue[1+#catalogue]=site.."[1+#"..site.."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
 if not orientation and type(navigate[idx])=="userdata"and tostring(navigate[idx]):find("dual_Capable_Map")==1 and pointer[navigate[idx]]==nil then
 recycled[navigate[idx]]=1+(recycled[navigate[idx]]or 0)
 end
@@ -5502,10 +5773,10 @@ if not anchor then
 pointer[replica or indexed_cache[idx2]]=false
 catalogue[1+#catalogue]=site.."["..entry.."]=false"
 elseif replica or not rawequal(indexed_cache[idx2],key)then
-pointer[replica or indexed_cache[idx2]]=value
 pointer[key]=nil
-catalogue[1+#catalogue]=site.."["..entry.."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
+pointer[replica or indexed_cache[idx2]]=value
 catalogue[1+#catalogue]=site.."["..(orientation and("%q"):format(key)or disambiguous or(ambiguous and("%q"):format(key)or site.."["..("%q"):format(value).."]")).."]=nil"
+catalogue[1+#catalogue]=site.."["..entry.."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
 if not orientation and type(navigate[anchor])=="userdata"and tostring(navigate[anchor]):find("dual_Capable_Map")==1 and pointer[navigate[anchor]]==nil then
 recycled[navigate[anchor]]=1+(recycled[navigate[anchor]]or 0)
 end
@@ -5784,10 +6055,10 @@ if logue and type(key)=="userdata"and tostring(key):find("dual_Capable_Map")==1 
 return false
 end
 if not rawequal(replacement,key)then
-pointer[replacement]=value
 pointer[key]=nil
-catalogue[1+#catalogue]=site.."["..(logue or("%q"):format(replacement)).."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
+pointer[replacement]=value
 catalogue[1+#catalogue]=site.."["..(orientation and("%q"):format(key)or disambiguous or(ambiguous and("%q"):format(key)or site.."["..("%q"):format(value).."]")).."]=nil"
+catalogue[1+#catalogue]=site.."["..(logue or("%q"):format(replacement)).."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
 if not orientation and type(navigate[index])=="userdata"and tostring(navigate[index]):find("dual_Capable_Map")==1 and pointer[navigate[index]]==nil then
 recycled[navigate[index]]=1+(recycled[navigate[index]]or 0)
 end
@@ -6080,10 +6351,10 @@ if not anchor then
 pointer[replica or collected_individuals[idx2]]=false
 catalogue[1+#catalogue]=site.."["..entry.."]=false"
 elseif replica or not rawequal(collected_individuals[idx2],key)then
-pointer[replica or collected_individuals[idx2]]=value
 pointer[key]=nil
-catalogue[1+#catalogue]=site.."["..entry.."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
+pointer[replica or collected_individuals[idx2]]=value
 catalogue[1+#catalogue]=site.."["..(orientation and("%q"):format(key)or disambiguous or(ambiguous and("%q"):format(key)or site.."["..("%q"):format(value).."]")).."]=nil"
+catalogue[1+#catalogue]=site.."["..entry.."]="..(orientation and site.."["..("%q"):format(key).."]"or("%q"):format(value))
 if not orientation and type(navigate[anchor])=="userdata"and tostring(navigate[anchor]):find("dual_Capable_Map")==1 and pointer[navigate[anchor]]==nil then
 recycled[navigate[anchor]]=1+(recycled[navigate[anchor]]or 0)
 end
@@ -6349,7 +6620,11 @@ else
 probe_names_en_route[navigate[idx1]]=names[navigate[idx1]]
 end
 probe_route[1+#probe_route]=navigate[idx1]
-navigate[idx1][unique_key_parents][assemble_Route(nil,true)]={replicate(probe_route,1),replicate(probe_names_en_route,1)}
+local assembler={tostring(probe_route[1])}
+for idx2=2,#probe_route do
+assembler[1+#assembler]="["..tostring(probe_route[idx2]).."]"
+end
+navigate[idx1][unique_key_parents][table.concat(assembler)]={replicate(probe_route,1),replicate(probe_names_en_route,1)}
 probe=navigate[idx1]
 end
 else
@@ -6556,14 +6831,47 @@ end
 navigate=table.move(reset,1,#navigate,1,navigate)
 end
 idx1,collected_routes,collected_names_en_route=0,{},{}
-local onset,searched,how,whence,gen_func,k,v,target_is_node,target_representation=#probe_route,{},{},{}
+local searched,target_is_node,target_representation={}
 if type(target)=="userdata"and tostring(target):find("dual_Capable_Map")==1 then
 target_is_node=true
 elseif type(target)=="string"and utf8.len(target)>6 then
 target_representation=target(":3")..".."..target(utf8.len(target)-2 ..":")
 end
-local chosen
-::next_node::
+
+local recursive_Search1
+local function recursive_Search2(couple,chosen)
+if searched[couple[2]]then
+return
+else
+searched[couple[2]]=true
+end
+if type(couple[2][unique_key_parents])~="userdata"or tostring(couple[2][unique_key_parents]):find("dual_Capable_Map")~=1 or couple[2][unique_key_parents][unique_key_meta]~="collected_nodes"then
+couple[2][unique_key_parents]=require(module_name).c_UpBinds.dual_Capable_Map{[unique_key_meta]="collected_nodes"}
+end
+local merged_keys=probe:lookUp(couple[2])
+if type(merged_keys)=="table"and merged_keys[unique_key_meta]=="merged_keys"then
+if not env[probebase_index][unique_key_parents]:lookUp(couple[2])then
+table.insert(env[probebase_index][unique_key_parents],couple[2])
+end
+probe_names_en_route[couple[2]]="root"..probebase_index..".disambiguity["..env[probebase_index][unique_key_parents]:lookUp(couple[2]).."]"
+else
+probe_names_en_route[couple[2]]=couple[1]
+end
+probe_route[1+#probe_route]=couple[2]
+local assembler={tostring(probe_route[1])}
+for idx2=2,#probe_route do
+assembler[1+#assembler]="["..tostring(probe_route[idx2]).."]"
+end
+couple[2][unique_key_parents][table.concat(assembler)]={replicate(probe_route,1),replicate(probe_names_en_route,1)}
+if dispose_on_leave and #probe_route>1 and type(cache_pointer[unique_key_parents])=="userdata"and tostring(cache_pointer[unique_key_parents]):find("dual_Capable_Map")==1 and cache_pointer[unique_key_parents][unique_key_meta]=="collected_nodes"and recycled:nLookUp(cache_pointer[unique_key_parents])~=recycled:lookUp(cache_pointer[unique_key_parents])then
+cache_pointer[unique_key_parents]=require(module_name).c_UpBinds.dual_Capable_Map{[unique_key_meta]="collected_nodes"}
+recycled[1+#recycled]=cache_pointer[unique_key_parents]
+recycled[cache_pointer[unique_key_parents]]=#recycled
+end
+recursive_Search1(couple[2],chosen)
+end
+
+function recursive_Search1(probe,chosen)
 if chosen then
 if type(probe[unique_key_parents])=="userdata"and tostring(probe[unique_key_parents]):find("dual_Capable_Map")==1 and probe[unique_key_parents][unique_key_meta]=="collected_nodes"then
 for k,v in probe[unique_key_parents]:__pairs(#probe[unique_key_parents])do
@@ -6592,8 +6900,17 @@ names[v]=probe
 ::continue::
 end
 end
-chosen=nil
 end
+local route_representation={}
+for idx2=1,#probe_route do
+local node_name
+if type(probe_names_en_route[probe_route[idx2]])=="string"and utf8.len(probe_names_en_route[probe_route[idx2]])>127 then
+node_name=probe_names_en_route[probe_route[idx2]](":127")
+end
+route_representation[1+#route_representation]=node_name or tostring(probe_names_en_route[probe_route[idx2]])
+end
+route_representation=table.concat(route_representation,"»")
+local couple
 for idx2=1,2 do
 local merged_keys
 if idx2<2 then
@@ -6623,7 +6940,15 @@ idx1=1+idx1
 collected_routes[idx1]=replicate(probe_route,1)
 collected_names_en_route[idx1]=replicate(probe_names_en_route,1)
 end
-if type(merged_keys[idx3])=="userdata"and tostring(merged_keys[idx3]):find("dual_Capable_Map")==1 and cue=="find"then
+if type(merged_keys[idx3])=="userdata"and tostring(merged_keys[idx3]):find("dual_Capable_Map")==1 then
+if cue=="scout"then
+if couple then
+couple[1],couple[2]=target,merged_keys[idx3]
+else
+couple={target,merged_keys[idx3]}
+end
+recursive_Search2(couple,true)
+elseif cue=="find"then
 local contents,content=serialise(merged_keys[idx3],false)
 if utf8.len(contents)>127 then
 contents=contents(":127")
@@ -6631,10 +6956,19 @@ end
 if type(target)=="string"and utf8.len(target)>127 then
 content=target(":127")
 end
-print(idx1,content or target,merged_keys[idx3],contents)
+print(idx1,content or target,merged_keys[idx3],contents,route_representation)
 navigate[idx1]=merged_keys[idx3]
 names[merged_keys[idx3]]=target
-elseif target_is_node and cue=="find"then
+end
+elseif target_is_node then
+if cue=="scout"then
+if couple then
+couple[1],couple[2]=merged_keys[idx3],target
+else
+couple={merged_keys[idx3],target}
+end
+recursive_Search2(couple,true)
+elseif cue=="find"then
 local contents,content=serialise(target,false)
 if utf8.len(contents)>127 then
 contents=contents(":127")
@@ -6642,9 +6976,10 @@ end
 if type(merged_keys[idx3])=="string"and utf8.len(merged_keys[idx3])>127 then
 content=merged_keys[idx3](":127")
 end
-print(idx1,content or merged_keys[idx3],target,contents)
+print(idx1,content or merged_keys[idx3],target,contents,route_representation)
 navigate[idx1]=target
 names[target]=merged_keys[idx3]
+end
 elseif cue=="find"then
 local content1,content2
 if type(target)=="string"and utf8.len(target)>127 then
@@ -6653,7 +6988,7 @@ end
 if type(merged_keys[idx3])=="string"and utf8.len(merged_keys[idx3])>127 then
 content2=merged_keys[idx3](":127")
 end
-print(idx1,content1 or target,content2 or merged_keys[idx3])
+print(idx1,content1 or target,content2 or merged_keys[idx3],route_representation)
 navigate[idx1]=merged_keys[idx3]
 names[merged_keys[idx3]]=target
 end
@@ -6684,7 +7019,15 @@ idx1=1+idx1
 collected_routes[idx1]=replicate(probe_route,1)
 collected_names_en_route[idx1]=replicate(probe_names_en_route,1)
 end
-if type(merged_keys)=="userdata"and tostring(merged_keys):find("dual_Capable_Map")==1 and cue=="find"then
+if type(merged_keys)=="userdata"and tostring(merged_keys):find("dual_Capable_Map")==1 then
+if cue=="scout"then
+if couple then
+couple[1],couple[2]=target,merged_keys
+else
+couple={target,merged_keys}
+end
+recursive_Search2(couple,true)
+elseif cue=="find"then
 local contents,content=serialise(merged_keys,false)
 if utf8.len(contents)>127 then
 contents=contents(":127")
@@ -6692,10 +7035,19 @@ end
 if type(target)=="string"and utf8.len(target)>127 then
 content=target(":127")
 end
-print(idx1,content or target,merged_keys,contents)
+print(idx1,content or target,merged_keys,contents,route_representation)
 navigate[idx1]=merged_keys
 names[merged_keys]=target
-elseif target_is_node and cue=="find"then
+end
+elseif target_is_node then
+if cue=="scout"then
+if couple then
+couple[1],couple[2]=merged_keys,target
+else
+couple={merged_keys,target}
+end
+recursive_Search2(couple,true)
+elseif cue=="find"then
 local contents,content=serialise(target,false)
 if utf8.len(contents)>127 then
 contents=contents(":127")
@@ -6703,9 +7055,10 @@ end
 if type(merged_keys)=="string"and utf8.len(merged_keys)>127 then
 content=merged_keys(":127")
 end
-print(idx1,content or merged_keys,target,contents)
+print(idx1,content or merged_keys,target,contents,route_representation)
 navigate[idx1]=target
 names[target]=merged_keys
+end
 elseif cue=="find"then
 local couple={merged_keys,target}
 table.sort(couple,determine_Orientation)
@@ -6716,27 +7069,14 @@ end
 if type(couple[2])=="string"and utf8.len(couple[2])>127 then
 content2=couple[2](":127")
 end
-print(idx1,content1 or couple[1],content2 or couple[2])
+print(idx1,content1 or couple[1],content2 or couple[2],route_representation)
 navigate[idx1]=couple[2]
 names[couple[2]]=couple[1]
 end
 ::continue::
 end
 end
-gen_func=pairs(exact and probe[unique_key_meta]or probe,false)
-::next_pair::
-v,k=gen_func(nil,v)
-if v==nil then
-if #probe_route>onset then
-probe_names_en_route[probe_route[#probe_route]]=nil
-probe_route[#probe_route]=nil
-probe=probe_route[#probe_route]
-gen_func=table.remove(how)
-v=table.remove(whence)
-goto next_pair
-end
-return collected_routes,collected_names_en_route,cue=="find"or 0
-end
+for v,k in(exact and probe[unique_key_meta]or probe):__pairs(false)do
 if type(k)~="boolean"and type(k)~="number"and type(k)~="string"and type(v)~="boolean"and type(v)~="number"and type(v)~="string"then
 local contents1,contents2=serialise(k,false),serialise(v,false)
 if utf8.len(contents1)>127 then
@@ -6749,18 +7089,30 @@ warn("Invalid DataBase Pair - ",contents1," and ",contents2," - They Have Been R
 recycled[k]=1+(recycled[k]or 0)
 recycled[v]=1+(recycled[v]or 0)
 probe[k]=nil
-goto next_pair
+goto continue
 end
-local couple,is_node
+local is_node
 if type(k)=="userdata"and tostring(k):find("dual_Capable_Map")==1 then
+if couple then
+couple[1],couple[2]=v,k
+else
 couple={v,k}
+end
 is_node=true
 elseif type(v)=="userdata"and tostring(v):find("dual_Capable_Map")==1 then
+if couple then
+couple[1],couple[2]=k,v
+else
 couple={k,v}
+end
 is_node=true
 else
 local merged_keys=(exact and probe[unique_key_meta]or probe):lookUp(v)
+if couple then
+couple[1],couple[2]=v,k
+else
 couple={v,k}
+end
 if type(merged_keys)~="table"or merged_keys[unique_key_meta]~="merged_keys"then
 table.sort(couple,determine_Orientation)
 end
@@ -6796,43 +7148,25 @@ end
 idx1=1+idx1
 collected_routes[idx1]=replicate(probe_route,1)
 collected_names_en_route[idx1]=replicate(probe_names_en_route,1)
-print(idx1,content or couple[1],is_node and(tostring(couple[2]).."\t"..contents)or(contents or couple[2]))
+print(idx1,content or couple[1],is_node and(tostring(couple[2]).."\t"..contents)or contents or couple[2],route_representation)
 navigate[idx1]=couple[2]
 names[couple[2]]=couple[1]
 end
 end
 if exact or is_node then
-local cache_probe=probe
-if type(couple[2][unique_key_parents])~="userdata"or tostring(couple[2][unique_key_parents]):find("dual_Capable_Map")~=1 or couple[2][unique_key_parents][unique_key_meta]~="collected_nodes"then
-couple[2][unique_key_parents]=require(module_name).c_UpBinds.dual_Capable_Map{[unique_key_meta]="collected_nodes"}
+recursive_Search2(couple,chosen)
+if chosen then
+chosen=nil
 end
-local merged_keys=probe:lookUp(couple[2])
-if type(merged_keys)=="table"and merged_keys[unique_key_meta]=="merged_keys"then
-if not env[probebase_index][unique_key_parents]:lookUp(couple[2])then
-table.insert(env[probebase_index][unique_key_parents],couple[2])
 end
-probe_names_en_route[couple[2]]="root"..probebase_index..".disambiguity["..env[probebase_index][unique_key_parents]:lookUp(couple[2]).."]"
-else
-probe_names_en_route[couple[2]]=couple[1]
+::continue::
 end
-probe_route[1+#probe_route]=couple[2]
-local assembler={tostring(probe_route[1])}
-for idx2=2,#probe_route do
-assembler[1+#assembler]="["..tostring(probe_route[idx2]).."]"
+probe_names_en_route[probe_route[#probe_route]]=nil
+probe_route[#probe_route]=nil
 end
-couple[2][unique_key_parents][table.concat(assembler)]={replicate(probe_route,1),replicate(probe_names_en_route,1)}
-probe=couple[2]
-if dispose_on_leave and #probe_route>1 and type(cache_pointer[unique_key_parents])=="userdata"and tostring(cache_pointer[unique_key_parents]):find("dual_Capable_Map")==1 and cache_pointer[unique_key_parents][unique_key_meta]=="collected_nodes"and recycled:nLookUp(cache_pointer[unique_key_parents])~=recycled:lookUp(cache_pointer[unique_key_parents])then
-cache_pointer[unique_key_parents]=require(module_name).c_UpBinds.dual_Capable_Map{[unique_key_meta]="collected_nodes"}
-recycled[1+#recycled]=cache_pointer[unique_key_parents]
-recycled[cache_pointer[unique_key_parents]]=#recycled
-end
-how[1+#how]=gen_func
-whence[1+#whence]=v
-v=nil
-goto next_node
-end
-goto next_pair
+
+recursive_Search1(probe)
+return collected_routes,collected_names_en_route,cue=="find"or 0
 end
 
 ::just_arrived::
@@ -6841,6 +7175,9 @@ for idx=1,#navigate do
 names[navigate[idx]]=nil
 end
 navigate=table.move(reset,1,#navigate,1,navigate)
+end
+if collected_routes or collected_names_en_route then
+collected_routes,collected_names_en_route=nil
 end
 local idx1=0
 if type(pointer[unique_key_meta])=="userdata"and tostring(pointer[unique_key_meta]):find("dual_Capable_Map")==1 and pointer[unique_key_meta][unique_key_meta]=="collected_nodes"then
@@ -7144,7 +7481,7 @@ if collected_routes or collected_names_en_route then
 warn("Impossible Attempt to Scour Again a Found List!")
 else
 collected_routes,collected_names_en_route,cache_idx1=found_to_Index(directive,"scout",cache_idx1)
-if math.tointeger(tonumber(collected_routes))>0 and type(collected_names_en_route)=="string"then
+if math.tointeger(tonumber(collected_routes))and math.tointeger(tonumber(collected_routes))>0 and type(collected_names_en_route)=="string"then
 collected_routes,collected_names_en_route,cache_idx1=nil,nil,collected_routes
 end
 end
@@ -7156,6 +7493,9 @@ for idx2=1,#navigate do
 names[navigate[idx2]]=nil
 end
 navigate=table.move(reset,1,#navigate,1,navigate)
+end
+if collected_routes or collected_names_en_route then
+collected_routes,collected_names_en_route=nil
 end
 if flush and #on_display>0 then
 on_display=table.move(on_display,1+flush,#on_display,1,on_display)
@@ -7371,9 +7711,6 @@ goto cut_short2
 end
 export_by_Index(directive)
 end
-if collected_routes or collected_names_en_route then
-collected_routes,collected_names_en_route=nil
-end
 goto been_awhile
 elseif directive=="dump"then
 ambiguity_occurred=true
@@ -7427,9 +7764,6 @@ cache_pointer[unique_key_parents]=require(module_name).c_UpBinds.dual_Capable_Ma
 recycled[1+#recycled]=cache_pointer[unique_key_parents]
 recycled[cache_pointer[unique_key_parents]]=#recycled
 end
-end
-if collected_routes or collected_names_en_route then
-collected_routes,collected_names_en_route=nil
 end
 goto just_arrived
 ::before_exit::
